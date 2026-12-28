@@ -1,0 +1,11 @@
+services:
+  mtecmqtt:
+    image: bachmannlinus/mtecmqtt:2.0.2
+    restart: unless-stopped
+    volumes:
+      - type: bind
+        source: ./config.yaml
+        target: /app/config.yaml
+        read_only: true
+        bind:
+          create_host_path: false

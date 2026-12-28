@@ -1,0 +1,7 @@
+# Copy to config.yaml and replace both hostnames before starting.
+MODBUS_IP: inverter.example.invalid
+MQTT_SERVER: broker.example.invalid
+MQTT_LOGIN: ''
+MQTT_PASSWORD: ''
+HASS_ENABLE: true
+HASS_BIRTH_GRACETIME: 15

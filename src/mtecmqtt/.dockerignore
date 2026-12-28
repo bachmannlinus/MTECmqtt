@@ -1,0 +1,10 @@
+*
+!requirements.txt
+!config.py
+!defaults.yaml
+!registers.yaml
+!update_config.py
+!hass_int.py
+!mqtt.py
+!MTECmodbusAPI.py
+!mtec_mqtt.py
